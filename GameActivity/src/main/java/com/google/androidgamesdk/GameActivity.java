@@ -20,7 +20,7 @@ import static android.view.inputmethod.EditorInfo.IME_ACTION_NONE;
 import static android.view.inputmethod.EditorInfo.IME_MASK_ACTION;
 import static android.view.inputmethod.EditorInfo.IME_FLAG_NO_ENTER_ACTION;
 
-import android.app.Activity;
+import androidx.appcompat.app.AppCompatActivity;
 import android.content.pm.ActivityInfo;
 import android.content.pm.PackageManager;
 import android.content.res.AssetManager;
@@ -44,7 +44,7 @@ import dalvik.system.BaseDexClassLoader;
 import java.io.File;
 
 public class GameActivity
-    extends Activity
+    extends AppCompatActivity
     implements SurfaceHolder.Callback2 {
   private static final String LOG_TAG = "GameActivity";
 
